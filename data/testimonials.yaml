@@ -1,55 +1,60 @@
 testimonials:
   - avatar: /images/admin/avatar1.png
-    name: Joko
+    name: Fajar
     message: >-
-      Saya menggunakan jasa pemasangan wallpaper dari wallpaper.bangunan.co
-      untuk rumah saya, dan hasilnya sangat memuaskan. Pemasangannya sangat rapi
-      dan hasilnya sesuai harapan.
+      Saya memanfaatkan jasa pasang wallpaper dari wallpaper.bangunan.co untuk
+      hunian saya, dan hasilnya sangat memuaskan. Pemasangannya rapi dan
+      hasilnya tepat seperti yang saya inginkan.
     response: >-
-      Kami sangat menghargai keyakinan Anda. Senang dapat memberikan layanan
-      berkualitas untuk Anda.
+      Kami sangat menghargai kepercayaan Anda. Senang dapat memberikan layanan
+      terbaik untuk Anda.
     rating: 5
   - avatar: /images/admin/avatar2.png
     name: Ayu
     message: >-
-      wallpaper.bangunan.co benar-benar membantu dalam memilih desain dan
-      melakukan pemasangan wallpaper di rumah saya. Hasilnya rapi sekali dan
-      sesuai harapan.
+      wallpaper.bangunan.co membantu sekali dalam memilih desain dan melakukan
+      pemasangan wallpaper di rumah saya. Hasilnya rapi sekali dan sesuai
+      harapan.
     response: >-
-      Terima kasih atas ulasannya. Kami gembira dapat memberikan layanan yang
-      berkualitas untuk Anda.
+      Kami sangat menghargai ulasan Anda! Senang mendengar bahwa Anda terkesan
+      dengan hasil pemasangan wallpaper kami.
     rating: 5
   - avatar: /images/admin/avatar3.png
-    name: Eko
+    name: Fajar
     message: >-
       Hasil pemasangan wallpaper dari wallpaper.bangunan.co sangat rapi dan
-      sesuai dengan harapan. Pekerjaan dilakukan dengan cepat dan sangat
+      seperti yang saya harapkan. Pekerjaan diselesaikan dengan efisien dan
       profesional.
     response: >-
-      Terima kasih, atas kepercayaan kepada kami. Kami senang bisa memberikan
-      hasil yang memuaskan untuk Anda.
+      Terima kasih! Kami berdedikasi memberikan layanan pemasangan wallpaper
+      terbaik dengan hasil yang memuaskan.
     rating: 5
   - avatar: /images/admin/avatar4.png
-    name: Budi
+    name: Andi
     message: >-
       Saya sangat puas dengan hasil pemasangan wallpaper dari
       wallpaper.bangunan.co. Dinding terlihat lebih segar dan bernilai estetika
       tinggi.
-    response: Kami sangat senang mendengar feedback Anda. Terima kasih banyak!
+    response: >-
+      Senang mendengar Anda senang dengan layanan kami. Terima kasih atas
+      kepercayaan kepada kami!
     rating: 5
   - avatar: /images/admin/avatar5.png
-    name: Lina
+    name: Ratna
     message: >-
       Layanan wallpaper.bangunan.co benar-benar baik. Hasil pemasangan wallpaper
-      berkualitas tinggi dan benar-benar sesuai harapan saya.
-    response: Kami sangat menghargai feedback Anda. Terima kasih atas kepercayaannya!
+      luar biasa dan memenuhi ekspektasi.
+    response: >-
+      Terima kasih! Kami senang dapat membantu mewujudkan proyek pemasangan
+      wallpaper Anda dengan hasil berkualitas.!
     rating: 5
   - avatar: /images/admin/avatar6.png
-    name: Samsul
+    name: Agus
     message: >-
-      Pemasangan wallpaper dari wallpaper.bangunan.co benar-benar memenuhi
-      kebutuhan renovasi rumah saya. Pengerjaannya tepat waktu dan sangat baik.
+      Proses pemasangan wallpaper dari wallpaper.bangunan.co benar-benar
+      memenuhi keperluan renovasi rumah saya. Pengerjaannya tepat waktu dan
+      rapi.
     response: >-
-      Terima kasih atas feedback. Kami gembira dapat memberikan hasil yang rapi
-      dan cepat untuk Anda.
+      Terima kasih atas ulasannya. Kami gembira dapat memberikan hasil yang
+      memuaskan untuk Anda.
     rating: 5
